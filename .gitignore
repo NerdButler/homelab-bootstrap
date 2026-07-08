@@ -1,0 +1,2 @@
+# Secrets — never commit. Backed up out-of-band (see RECOVERY.md).
+.env
