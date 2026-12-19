@@ -6,7 +6,7 @@
 # separately; it is gitignored and NOT included here.
 #
 # Example cron (daily at 02:30):
-#   30 2 * * *  /home/nerdbutler/Documents/Repos/homelab-bootstrap/backup.sh >> /var/log/gitea-backup.log 2>&1
+#   30 2 * * *  /home/nerdbutler/Projects/Repos/personal/homelab-bootstrap/backup.sh >> /var/log/gitea-backup.log 2>&1
 set -euo pipefail
 
 # --- config -----------------------------------------------------------------
